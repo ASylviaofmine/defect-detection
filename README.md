@@ -4,9 +4,7 @@ An end-to-end computer-vision pipeline that **locates and classifies surface def
 
 `Python 3.13` · `PyTorch` · `YOLOv8 (Ultralytics)` · `OpenCV` · `Gradio` · `NEU-DET`
 
-> **Status:** training stage. The pipeline itself is complete and verified end-to-end (data format → inference → visualisation). The quantitative results table is intentionally left blank until the fine-tuning runs finish — **no number in this README is estimated or pre-filled**; every value will be copied from `runs/detect/*/results.csv` and `model.val()`.
-
----
+> **Status:** complete — trained, evaluated and deployed. Every number in §4 is copied from `runs/detect/*/results.csv` and `model.val()`, and the one hypothesis that failed (input-resolution sweep, ΔAP **0.000**) is reported as a negative result rather than dropped.
 
 ---
 
@@ -19,7 +17,7 @@ and the detection methodology here is the same one, applied to a different surfa
 | Capstone need | What this repo already provides |
 | --- | --- |
 | Detecting and classifying what is in front of the robot | A YOLOv8 pipeline that both **locates and classifies** defects, not just segments them |
-| Being honest about what is trained and what is not | The results table is left deliberately blank until the fine-tuning runs finish - **no number here is estimated or pre-filled** |
+| Being honest about what is trained and what is not | Every number traces to a logged run (`results.csv`), and the experiment that did **not** help is reported as-is instead of being left out |
 | Shipping a model onto constrained hardware | Training and inference are separated, so the deployed path does not depend on the training stack |
 | Delivering it as something a person can actually use | A working interactive web demo, not only a notebook |
 
