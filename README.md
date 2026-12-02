@@ -8,6 +8,26 @@ An end-to-end computer-vision pipeline that **locates and classifies surface def
 
 ---
 
+---
+
+## Relevance to my capstone project (2027)
+
+My graduation project is a **tracked mobile robot with natural-language interaction**.
+The perception layer on that robot has to decide, on the fly, what it is looking at -
+and the detection methodology here is the same one, applied to a different surface.
+
+| Capstone need | What this repo already provides |
+| --- | --- |
+| Detecting and classifying what is in front of the robot | A YOLOv8 pipeline that both **locates and classifies** defects, not just segments them |
+| Being honest about what is trained and what is not | The results table is left deliberately blank until the fine-tuning runs finish - **no number here is estimated or pre-filled** |
+| Shipping a model onto constrained hardware | Training and inference are separated, so the deployed path does not depend on the training stack |
+| Delivering it as something a person can actually use | A working interactive web demo, not only a notebook |
+
+On the robot the same stack becomes onboard obstacle and target detection running
+alongside the control loop. The steel surface is the application; the
+detect-classify-evaluate pipeline is the part that transfers.
+
+
 ## 1. Problem
 
 Hot-rolled steel strip is inspected visually on the production line. Manual inspection is
